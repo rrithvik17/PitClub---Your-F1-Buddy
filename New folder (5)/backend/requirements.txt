@@ -1,0 +1,7 @@
+fastf1
+fastapi
+uvicorn
+websockets
+pandas
+numpy
+python-multipart

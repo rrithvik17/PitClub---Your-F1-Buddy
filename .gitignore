@@ -1,0 +1,27 @@
+# Node
+node_modules/
+dist/
+.env
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# FastF1 Cache
+*.pkl
+cache/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo

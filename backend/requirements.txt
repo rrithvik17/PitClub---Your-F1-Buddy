@@ -1,0 +1,16 @@
+fastf1
+fastapi
+uvicorn[standard]
+pandas
+numpy
+requests
+xgboost
+scikit-learn
+shap
+psycopg2-binary
+sqlalchemy
+python-multipart
+python-dotenv
+python-jose[cryptography]
+passlib[bcrypt]
+sqlite3
