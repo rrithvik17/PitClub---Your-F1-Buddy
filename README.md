@@ -12,9 +12,6 @@ A high-fidelity Formula 1 analytics and race reconstruction platform. PitClub pr
 .\start_all.ps1
 ```
 
-- **Intelligence Dashboard**: [http://localhost:5173](http://localhost:5173)
-- **Neural Hub API**: [http://localhost:8000](http://localhost:8000)
-
 ### 🛠️ Independent Execution (Manual)
 If you need to run or debug components separately:
 
