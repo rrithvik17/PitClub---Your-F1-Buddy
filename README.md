@@ -1,4 +1,4 @@
-# PitClub Intelligence Hub
+# PitClub - Your F1 buddy
 
 A high-fidelity Formula 1 analytics and race reconstruction platform. PitClub provides a digital cockpit for racing strategy, combining live telemetry simulation, Monte Carlo prediction engines, and deep-learning driver form analysis.
 
